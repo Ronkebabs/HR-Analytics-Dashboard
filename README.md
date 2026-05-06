@@ -31,8 +31,7 @@ To transform raw HR data into actionable insights that support strategic workfor
 ---
 
 ## 📷 Dashboard Preview
-
-![Dashboard](Nicon bank's dashboard.jpeg)
+![Dashboard](./Nicon%20bank's%20dashboard.jpeg)
 
 ---
 
